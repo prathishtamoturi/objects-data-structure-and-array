@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>JavaScript Object Structure and Array</h2>
+<script>
+var person = {
+    name: "Eliana", age: "11", hobby: "Gardening", favouriteFlower: "Rose"
+};
+var flowers = ["Rose", "Tulip", "Lily", "Sunflower", "Jasmine"];
+document.write("Person's name is : " + person.name);
+document.write("<br>Favourite flower is : " + person.favouriteFlower);
+document.write("<br>Before Popping the flowers are : " + flowers.join(" ^ "));
+document.write("<br>My favourite flower is : " + flowers[2]);
+flowers.pop();
+document.write("<br>After Popping the flowers are : " + flowers.join(" * "));
+
+</script>
+
+</body>
+</html>
